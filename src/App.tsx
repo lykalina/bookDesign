@@ -125,7 +125,7 @@ export default function App() {
                                         ? tab.color
                                         : "#B9B5AC",
                                 }}
-                                className="px-[68px] py-[23px] rounded-[12px] transition-colors cursor-pointer"
+                                className="md:px-[68px] md:py-[23px] text-center px-[15px] py-[10px] rounded-[12px] transition-colors cursor-pointer"
                             >
                                 {tab.title}
                             </button>
