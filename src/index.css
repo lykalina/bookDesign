@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Lora";
+    src: url("../assets/fonts/Lora.ttf");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Cormorant Garamond";
+    src: url("../assets/fonts/CormorantGaramond-Bold.ttf");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@theme {
+    --font-title: "Cormorant Garamond", sans-serif;
+    --font-text: "Lora", sans-serif;
+}
