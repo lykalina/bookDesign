@@ -104,7 +104,7 @@ export default function App() {
         <div className="bg-[#F6F3ED] font-text text-[#282621] text-[20px] min-h-screen flex flex-col">
             <header className="pt-[20px] pl-[20px] pr-[20px] pb-[40px]">
                 <p className="text-right mb-[40px]">2026</p>
-                <h1 className="font-title text-[40px]">
+                <h1 className="font-title text-[40px] mb-[10px]">
                     Чек-лист интерфейсных решений
                 </h1>
                 <p>
