@@ -19,6 +19,6 @@
     --font-text: "Lora", sans-serif;
 }
 
-h1, h2, h3, p, span, div {
+h1, h2, h3, p, span {
     line-height: 1.1;
 }
