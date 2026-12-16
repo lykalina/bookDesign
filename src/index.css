@@ -18,3 +18,7 @@
     --font-title: "Cormorant Garamond", sans-serif;
     --font-text: "Lora", sans-serif;
 }
+
+h1, h2, h3, p, span {
+    line-height: 1;
+}
