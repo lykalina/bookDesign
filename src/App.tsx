@@ -104,7 +104,7 @@ export default function App() {
         <div className="bg-[#F6F3ED] font-text text-[#282621] text-[20px] min-h-screen flex flex-col">
             <header className="pt-[20px] pl-[20px] pr-[20px] pb-[40px]">
                 <p className="text-right mb-[40px]">2026</p>
-                <h1 className="font-title text-[40px] mb-[10px]">
+                <h1 className="font-title text-[40px] mb-[20px]">
                     Чек-лист интерфейсных решений
                 </h1>
                 <p>
@@ -170,7 +170,7 @@ export default function App() {
                                     key={group.id}
                                     className="bg-[#F6F3ED] rounded-[12px] p-[20px] text-[#282621]"
                                 >
-                                    <div className="font-title text-[40px]">
+                                    <div className="font-title text-[40px] leading-[1.1]">
                                         {groupNumber} / {meta?.title ?? group.id}
                                     </div>
 
