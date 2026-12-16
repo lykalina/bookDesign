@@ -170,7 +170,7 @@ export default function App() {
                                     key={group.id}
                                     className="bg-[#F6F3ED] rounded-[12px] p-[20px] text-[#282621]"
                                 >
-                                    <div className="font-title text-[40px] leading-[1.1]">
+                                    <div className="font-title text-[40px] leading-[1.1] mb-[20px]">
                                         {groupNumber} / {meta?.title ?? group.id}
                                     </div>
 
